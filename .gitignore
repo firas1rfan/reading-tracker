@@ -1,0 +1,17 @@
+﻿node_modules/
+dist/
+out/
+build/
+.cache/
+.parcel-cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# App data
+data/reading_list.json
+
+# OS junk
+.DS_Store
+Thumbs.db
